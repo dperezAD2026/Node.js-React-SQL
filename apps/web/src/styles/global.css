@@ -1,0 +1,47 @@
+:root {
+  --bg: #f6f8fb;
+  --paper: #ffffff;
+  --text: #172334;
+  --muted: #6b7584;
+  --brand: #0a7e78;
+  --brand-soft: #d8f4ed;
+  --danger: #b91c1c;
+  --border: #d9dfe8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: linear-gradient(180deg, #f9fbff 0%, var(--bg) 100%);
+  color: var(--text);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.appShell {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.appContent {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

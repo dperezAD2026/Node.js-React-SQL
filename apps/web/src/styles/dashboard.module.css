@@ -1,0 +1,37 @@
+.wrapper {
+  padding: 1rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(150px, 1fr));
+  gap: 0.6rem;
+}
+
+.cards article {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem;
+  background: white;
+}
+
+.cards p {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.distribucion {
+  margin-top: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: white;
+  padding: 0.75rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 160px 1fr 40px;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}

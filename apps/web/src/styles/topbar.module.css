@@ -1,0 +1,74 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 1.4rem;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.brandBlock {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #b2c700;
+  color: #1a1d17;
+  font-size: 1.2rem;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+
+.brand {
+  color: #151d29;
+  font-weight: 700;
+  font-size: 1.85rem;
+  text-decoration: none;
+}
+
+.tagline {
+  margin: 0;
+  color: #5f6776;
+}
+
+.nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav a {
+  color: #4f5966;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 0.55rem 0.95rem;
+}
+
+.nav a:global(.active) {
+  color: #12150f;
+  background: #b2c700;
+}
+
+@media (max-width: 1024px) {
+  .brand {
+    font-size: 1.45rem;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  .nav a {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.9rem;
+  }
+}

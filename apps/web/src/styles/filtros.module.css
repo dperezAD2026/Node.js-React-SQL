@@ -1,0 +1,44 @@
+.filtros {
+  display: grid;
+  grid-template-columns: 82px repeat(4, minmax(140px, 1fr)) 120px 120px;
+  gap: 0.7rem;
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: #ffffff;
+  align-items: center;
+}
+
+.label {
+  color: #3f4957;
+  font-size: 1.05rem;
+}
+
+.filtros input,
+.filtros select,
+.filtros button {
+  border: 1px solid #d8dde4;
+  border-radius: 12px;
+  padding: 0.56rem 0.75rem;
+  background: white;
+}
+
+.apply {
+  background: #0a7e78;
+  color: #fff;
+  border: none;
+}
+
+.clear {
+  background: #edf2f7;
+  color: #334155;
+}
+
+@media (max-width: 1024px) {
+  .filtros {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+
+  .label {
+    grid-column: 1 / -1;
+  }
+}
